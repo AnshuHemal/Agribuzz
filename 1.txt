@@ -1,0 +1,28 @@
+admin 
+------------
+-ocasion manage
+-profile
+-change password
+-user list 
+-purchase customer order list 
+-seller category list 
+-seller product list 
+
+
+
+user  (seller)
+------------
+-manage category 
+-manage product
+-ocasion set time 
+-sell product list view 
+
+
+user(buyer)
+--------------
+-see product list 
+-biding product 
+-purchse product 
+-view purchase product 
+
+
